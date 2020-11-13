@@ -6,7 +6,7 @@
 
 **4. Living Quarters:** Some platforming, encounter with a melee enemy and first encounter with Swarmer enemy.
 
-**5. Ruined Library:** First encounter with Heavy enemy.
+**5. Ruined Library:** First encounter with Heavy enemy. Contains key to enter dungeon.
 
 **6. Dungeon:** Encounter with Ranged and Melee.
 
