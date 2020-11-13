@@ -1,7 +1,7 @@
-Ranged: Grunt, monster_army
+**Ranged:** Grunt, monster_army
 
-Melee: Knight, monster_knight
+**Melee:** Knight, monster_knight
 
-Swarmer: Rottwiler, monster_dog
+**Swarmer: **Rottwiler, monster_dog
 
-Heavy: Ogre, monster_ogre
+**Heavy:** Ogre, monster_ogre
