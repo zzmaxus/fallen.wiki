@@ -1,5 +1,7 @@
 ### Metrics:
 
+***
+
 1. The player is about 48 units tall and 32 units wide.
 1. The narrowest path I want to use is about 48 units wide.
 1. The standard path I want to use is about 160 units wide.
