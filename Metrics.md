@@ -14,3 +14,7 @@
 1. Ceilings in a confined hallway are about 96 units tall.
 1. Short hallways are about 304 units long.
 1. Long hallways are about 464 units long.
+
+Watch my video walkthrough of these metrics here:
+
+![Imgur](https://i.imgur.com/fCM6Hls.png)
