@@ -19,4 +19,4 @@
 
 Watch my video walkthrough of these metrics here:
 
-![Imgur](https://i.imgur.com/fCM6Hls.png)
+![https://youtu.be/1w6tKOTvgWo](https://i.imgur.com/fCM6Hls.png)
