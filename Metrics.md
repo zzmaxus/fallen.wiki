@@ -18,5 +18,4 @@
 1. Long hallways are about 464 units long.
 
 Watch my video walkthrough of these metrics here:
-
-![https://youtu.be/1w6tKOTvgWo](https://i.imgur.com/fCM6Hls.png)
+[![YouTube thumbnail](https://i.imgur.com/fCM6Hls.png)](https://youtu.be/1w6tKOTvgWo)
