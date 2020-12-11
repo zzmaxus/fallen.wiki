@@ -2,3 +2,5 @@ In creating my greybox, I found that it was actually fairly nice to work out flo
 
 I utilized prototype wad, with the floors being gray, walls and ceilings being red, locked doors being white, and cover being yellow.
 
+Find a more thorough examination of my Graybox here!:
+[![YouTube thumbnail](https://i.imgur.com/n3fS4Yr.png)](https://youtu.be/xKrgfYCl0hU)
